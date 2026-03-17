@@ -1,0 +1,11 @@
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.csproj.AssemblyReference.cache
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.Form1.resources
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.Properties.Resources.resources
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.csproj.GenerateResource.cache
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.csproj.CoreCompileInputs.cache
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\bin\Debug\LINQ_pavl.exe.config
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\bin\Debug\LINQ_pavl.exe
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\bin\Debug\LINQ_pavl.pdb
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.exe
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.pdb
+C:\Users\Olga\Downloads\Павлов Максим ПР-23\Алгоритмы\LINQ_pavl\LINQ_pavl\obj\Debug\LINQ_pavl.exe.config
